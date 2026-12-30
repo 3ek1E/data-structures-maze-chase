@@ -1,0 +1,9 @@
+/build/
+/leaderboard.tsv
+*.exe
+~$*
+
+# Course handouts and the original report template
+/26-27-1数据结构课程设计大作业.pdf
+/数据结构吃豆人.pdf
+/数据结构课程设计报告.docx
